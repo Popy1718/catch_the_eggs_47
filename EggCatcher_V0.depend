@@ -1,0 +1,35 @@
+# depslib dependency file v1.0
+1758683702 source:c:\users\yd_sa\onedrive\documents\codeblocks\eggcatcher_v0\main.cpp
+	<GL/glut.h>
+	<cstdlib>
+	<ctime>
+	<vector>
+	<cmath>
+	<string>
+	<sstream>
+	<algorithm>
+
+1758751499 c:\program files\codeblocks\mingw\include\gl\glut.h
+	"freeglut_std.h"
+
+1758751499 c:\program files\codeblocks\mingw\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1758753424 source:c:\users\windows\documents\codeblocks\eggcatcher_v0\main.cpp
+	<GL/glut.h>
+	<cstdlib>
+	<ctime>
+	<vector>
+	<cmath>
+	<string>
+	<sstream>
+	<algorithm>
+
